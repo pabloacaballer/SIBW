@@ -1,0 +1,227 @@
+body{
+
+    background: #f4f4f4;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    width: auto;
+    margin: 0px auto;
+    border: 1px solid black;
+
+}
+
+
+header{
+    background-color: #b32020;
+    color: white;
+    
+
+    margin: auto;
+    height: auto;
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+header img {
+
+    height: 100px;
+
+}
+
+header nav ul{
+   
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#enlaces-header a{
+
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+
+}
+
+
+#enlaces-header a:hover{
+
+
+    color: #ffcccc;
+    border-radius: 5px;
+}
+
+
+
+
+.contenedor-principal{
+
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: 100%;
+}
+
+
+.cabecera-articulo img{
+    max-width: 100%;
+    height: 50px;
+    
+
+}
+
+aside{
+    width: 15%;
+    box-sizing: border-box;
+    min-width: 150px;
+    
+}
+
+aside nav ul{
+    /*PARA PONER LOS ENLACES EN COLUMNA*/
+    display: flex;
+    list-style-type: none;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.boton{
+    /*HAY QUE CONVERTIRLO EN BLOQUE PARA QUE TENGA DIMENSIONES*/
+    display: block;
+
+    background-color: #b32020;
+    color:white;
+    width: 100%;
+    /*PARA QUITAR SUBRAYADO*/
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 0;
+
+    /*PARA QUE PAREZCA MAS REAL*/
+     border: none;
+    border-radius: 5px;
+    font-weight: bold;  
+    /*SOMBRA*/
+    box-shadow: 2px 2px 0px lightcoral;
+}
+
+/*PARA EL EFECTO AL PASAR EL RATON */
+.boton:hover{
+
+    background-color:#333;
+    color: white;
+    
+
+
+}
+
+main{
+
+    width: 85%;
+
+}
+
+
+.cabecera-articulo{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.redes-sociales{
+
+    position: fixed;
+    right: 20px;
+    top: 38%;
+    transform: translateY(-50%);
+}
+.redes-sociales img{
+
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.1); 
+}
+
+section{
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.galeria{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0px;
+
+}
+.galeria figure{
+
+    flex: 1 1 300px;
+    margin: 0;
+
+}
+.galeria figure figcaption{
+
+    font-size: auto;
+
+}
+
+.enlace-legal{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin-block-end: 20px;
+
+}
+
+.enlace-legal a{
+
+    text-decoration: none;
+    color:white;
+}
+
+.enlace-legal a:hover{
+
+    color: #ffcccc;
+    border-radius: 5px;
+}
+
+
+footer{
+
+    background-color: #b32020;
+    color: white;
+   
+}
+
+.copyright{
+
+    text-align: right;
+    margin: 0;
+    color: white
+  
+}
+header, aside, main, footer {
+    padding: 15px;      /* ESPACIO INTERIOR */ 
+    box-sizing: border-box; 
+}

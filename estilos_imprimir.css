@@ -1,0 +1,74 @@
+body{
+
+    background-color: white;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+    border: none;
+     
+}
+
+
+header, nav, aside, .redes-sociales, .menu-lateral, .enlace-legal{
+
+    display: none;
+
+}
+
+header{
+
+    background: none;
+    color: black;
+    display: block;
+    text-align: center;
+    border-top: 1px solid #ccc;
+   
+    
+
+}
+
+header img{
+
+    height: 80px;
+    float: left;
+
+}
+
+
+img {
+    filter: grayscale(100%);
+    max-width: 100%;
+}
+
+footer {
+    background: none ;
+    color: black ;
+    border-top: 1px solid #ccc;
+    margin-top: 50px;
+    font-size: 10px; 
+    text-align: center;
+}
+
+.copyright {
+    text-align: center;
+    color: black;
+}
+
+main {
+    width: 100% ;
+    margin: 0;
+
+}
+
+.galeria{
+
+    display: flex;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0;
+    
+
+}
